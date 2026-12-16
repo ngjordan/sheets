@@ -44,4 +44,4 @@ pollster = "1"
 [target.'cfg(target_os = "macos")'.dependencies]
 # Registers the Finder / Open With Apple-event handler before the event loop starts (the shell
 # drains the inbox). Pinned exactly: review the diff before bumping.
-fmv-macos-events = "=0.1.0"
+fmv-macos-events = "=0.2.0"
